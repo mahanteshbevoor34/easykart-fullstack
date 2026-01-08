@@ -1,0 +1,871 @@
+2026-01-08T12:19:55.349+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.EasyKartBackendApplication         : Starting EasyKartBackendApplication using Java 25.0.1 with PID 5612 (C:\Users\manoj\Downloads\EasyKartBackend (1)\EasyKartBackend\target\classes started by Manoj in C:\Users\manoj\Downloads\EasyKartBackend (1)\EasyKartBackend)
+2026-01-08T12:19:55.353+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.EasyKartBackendApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-01-08T12:19:55.433+05:30  INFO 5612 --- [easykart-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-08T12:19:55.434+05:30  INFO 5612 --- [easykart-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-08T12:19:58.141+05:30  INFO 5612 --- [easykart-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-08T12:19:58.680+05:30  INFO 5612 --- [easykart-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 514 ms. Found 7 JPA repository interfaces.
+2026-01-08T12:19:59.572+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=55087c15-f4c4-3562-8abe-80048e2c32af
+2026-01-08T12:20:00.925+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-01-08T12:20:00.989+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-08T12:20:00.992+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-01-08T12:20:01.269+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-08T12:20:01.270+05:30  INFO 5612 --- [easykart-service] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5835 ms
+2026-01-08T12:20:01.929+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-08T12:20:02.111+05:30  INFO 5612 --- [easykart-service] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2026-01-08T12:20:02.205+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-01-08T12:20:02.724+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-08T12:20:02.804+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-08T12:20:03.773+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@723062ca
+2026-01-08T12:20:03.777+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-08T12:20:03.911+05:30  WARN 5612 --- [easykart-service] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-08T12:20:03.954+05:30  INFO 5612 --- [easykart-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.36
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-08T12:20:06.511+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-08T12:20:08.542+05:30  INFO 5612 --- [easykart-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-08T12:20:09.369+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.SecurityConfig            : SecurityConfig initialized
+2026-01-08T12:20:09.371+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.SecurityConfig            : Using BCryptPasswordEncoder
+2026-01-08T12:20:09.689+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.service.RazorpayService            : Initializing Razorpay client...
+2026-01-08T12:20:09.943+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.service.RazorpayService            : Razorpay client initialized successfully.
+2026-01-08T12:20:10.241+05:30  WARN 5612 --- [easykart-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-08T12:20:10.375+05:30  INFO 5612 --- [easykart-service] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-01-08T12:20:10.501+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.SecurityConfig            : Building AuthenticationManager
+2026-01-08T12:20:10.510+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.SecurityConfig            : Configuring security filter chain
+2026-01-08T12:20:10.948+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.EasyKartBackend.security.WebConfig   : Mapping /uploads/** to local uploads directory
+2026-01-08T12:20:11.013+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.SecurityConfig            : SecurityFilterChain setup completed
+2026-01-08T12:20:11.098+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.SwaggerConfig             : Registering Swagger API group: easykart
+2026-01-08T12:20:11.155+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-01-08T12:20:11.502+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.SwaggerConfig             : Initializing Swagger OpenAPI configuration
+2026-01-08T12:20:11.520+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.SwaggerConfig             : Initializing Swagger OpenAPI configuration
+2026-01-08T12:20:12.132+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-08T12:20:12.329+05:30  INFO 5612 --- [easykart-service] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-01-08T12:20:12.467+05:30  WARN 5612 --- [easykart-service] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-01-08T12:20:12.578+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-01-08T12:20:12.627+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-01-08T12:20:12.636+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T12:20:12.652+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-01-08T12:20:12.653+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-01-08T12:20:12.653+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-01-08T12:20:12.654+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-01-08T12:20:12.654+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-01-08T12:20:12.654+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-01-08T12:20:12.654+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-01-08T12:20:13.691+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-01-08T12:20:13.693+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-01-08T12:20:13.697+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-01-08T12:20:13.701+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1767855013699 with initial instances count: 0
+2026-01-08T12:20:13.711+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application EASYKART-SERVICE with eureka with status UP
+2026-01-08T12:20:13.712+05:30  INFO 5612 --- [easykart-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1767855013712, current=UP, previous=STARTING]
+2026-01-08T12:20:13.716+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_EASYKART-SERVICE/Vivobook:easykart-service:8081: registering service...
+2026-01-08T12:20:13.753+05:30  INFO 5612 --- [easykart-service] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-01-08T12:20:13.755+05:30  INFO 5612 --- [easykart-service] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2026-01-08T12:20:13.789+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.EasyKartBackendApplication         : Started EasyKartBackendApplication in 19.318 seconds (process running for 20.858)
+2026-01-08T12:20:13.799+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.RoleInitializer           : Initializing system roles...
+2026-01-08T12:20:14.023+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_EASYKART-SERVICE/Vivobook:easykart-service:8081 - registration status: 204
+2026-01-08T12:20:14.133+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.RoleInitializer           : Creating missing role: ROLE_ADMIN
+2026-01-08T12:20:14.249+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.RoleInitializer           : Creating missing role: ROLE_USER
+2026-01-08T12:20:14.263+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.RoleInitializer           : Creating missing role: ROLE_SELLER
+2026-01-08T12:20:14.287+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.RoleInitializer           : Creating missing role: ROLE_DELIVERY
+2026-01-08T12:20:14.295+05:30  INFO 5612 --- [easykart-service] [restartedMain] c.e.E.security.RoleInitializer           : Role initialization completed.
+2026-01-08T12:20:43.695+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-01-08T12:20:43.696+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-01-08T12:20:43.696+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-01-08T12:20:43.696+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-01-08T12:20:43.696+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-01-08T12:20:43.697+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-01-08T12:20:43.697+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-01-08T12:20:43.745+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-01-08T12:25:12.658+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T12:30:12.662+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T12:32:22.004+05:30  WARN 5612 --- [easykart-service] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=47s932ms400ns).
+2026-01-08T12:35:53.353+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T12:40:53.372+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T12:45:53.380+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T12:50:53.390+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T12:55:53.396+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T13:00:53.411+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T13:05:53.422+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T13:10:53.428+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T13:15:53.433+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T13:49:38.199+05:30  WARN 5612 --- [easykart-service] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=29m15s433ms180µs).
+2026-01-08T13:50:11.878+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T13:50:26.928+05:30  WARN 5612 --- [easykart-service] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48s728ms568µs900ns).
+2026-01-08T13:55:11.879+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:00:11.893+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:05:11.895+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:10:11.906+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:15:11.914+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:20:11.923+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:25:11.931+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:30:11.937+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:35:11.945+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:40:11.960+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:45:11.965+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:46:44.304+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-08T14:46:44.305+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-08T14:46:44.322+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 17 ms
+2026-01-08T14:46:44.543+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:46:44.729+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:46:49.158+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:46:49.172+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:48:06.773+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:48:06.788+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:48:50.719+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.service.UserService  : User Registered Successfully: manoj
+2026-01-08T14:48:59.286+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:48:59.407+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.EasyKartBackend.security.JwtUtil     : Generating JWT token for user: manoj
+2026-01-08T14:48:59.492+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:48:59.493+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:48:59.513+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:48:59.514+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:48:59.520+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:48:59.522+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:48:59.522+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:48:59.526+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:48:59.547+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:48:59.552+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T14:48:59.571+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:48:59.572+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:48:59.574+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:48:59.574+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:48:59.580+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:48:59.581+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:48:59.581+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:48:59.583+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:48:59.585+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:48:59.590+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T14:49:00.490+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:49:00.490+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:49:00.499+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:49:00.499+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:49:00.504+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:49:00.504+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:49:00.504+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:49:00.507+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:49:00.508+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:49:00.519+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:49:00.519+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:49:00.521+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:49:00.521+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:49:00.527+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:49:00.527+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:49:00.527+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:49:00.530+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:49:00.531+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:50:11.969+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:50:26.829+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:50:26.830+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:50:26.833+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:50:26.833+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:50:26.841+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:50:26.841+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:50:26.841+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:50:26.844+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:50:26.845+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:50:26.851+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T14:50:26.860+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:50:26.861+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:50:26.863+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:50:26.863+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:50:26.869+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:50:26.870+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:50:26.870+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:50:26.872+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:50:26.873+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:50:26.878+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T14:50:27.820+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:50:27.820+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:50:27.822+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:50:27.822+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:50:27.827+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:50:27.827+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:50:27.827+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:50:27.831+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:50:27.832+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:50:27.844+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:50:27.844+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:50:27.846+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:50:27.846+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:50:27.852+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:50:27.852+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:50:27.852+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:50:27.855+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:50:27.856+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:52:12.003+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:52:12.115+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtUtil     : Generating JWT token for user: manoj
+2026-01-08T14:52:12.166+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:52:12.166+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:52:12.168+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:52:12.168+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:52:12.176+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:52:12.176+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:52:12.176+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:52:12.180+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:52:12.183+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:52:12.192+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T14:52:12.204+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:52:12.204+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:52:12.205+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:52:12.205+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:52:12.210+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:52:12.210+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:52:12.211+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:52:12.214+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:52:12.215+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:52:12.221+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T14:52:13.165+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:52:13.165+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:52:13.167+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:52:13.168+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:52:13.176+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:52:13.177+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:52:13.177+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:52:13.179+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:52:13.180+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:52:13.190+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:52:13.191+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:52:13.192+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:52:13.192+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:52:13.199+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:52:13.199+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:52:13.199+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:52:13.202+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:52:13.203+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:55:11.977+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T14:56:20.153+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:56:20.153+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:20.155+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:56:20.155+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:56:20.161+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:56:20.161+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:56:20.161+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:20.163+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:56:20.211+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:56:20.217+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.ProductService             : Creating new product for seller: manoj
+2026-01-08T14:56:20.217+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.ProductService             : Uploading product image for: Addidas
+2026-01-08T14:56:20.233+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.ProductService             : Image uploaded successfully: 49d9b62b-190f-4678-9430-3f54fc8a8050_adidas.jpg
+2026-01-08T14:56:20.244+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.ProductService             : Product created successfully with ID: 1
+2026-01-08T14:56:21.946+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:56:21.946+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:21.947+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:56:21.948+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:56:21.956+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:56:21.956+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:56:21.956+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:21.959+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:56:21.961+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:56:21.967+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T14:56:21.978+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:56:21.978+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:21.981+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:56:21.981+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:56:21.989+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:56:21.989+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:56:21.989+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:21.992+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:56:21.993+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T14:56:21.998+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-8] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T14:56:22.937+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:56:22.937+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:22.939+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:56:22.940+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:56:22.946+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:56:22.946+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:56:22.946+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:22.949+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:56:22.950+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-9] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T14:56:22.974+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T14:56:22.974+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:22.975+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T14:56:22.976+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T14:56:22.982+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T14:56:22.982+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T14:56:22.982+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T14:56:22.985+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T14:56:22.986+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-10] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T15:00:11.990+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T15:01:20.639+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T15:01:20.640+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:01:20.642+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T15:01:20.642+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T15:01:20.653+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T15:01:20.653+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T15:01:20.653+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:01:20.657+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T15:01:20.658+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T15:01:20.668+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T15:01:20.692+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T15:01:20.692+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:01:20.694+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T15:01:20.695+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T15:01:20.704+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T15:01:20.704+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T15:01:20.704+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:01:20.708+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T15:01:20.710+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T15:01:20.720+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-5] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T15:01:22.186+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T15:01:22.186+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:01:22.189+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T15:01:22.189+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T15:01:22.196+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T15:01:22.196+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T15:01:22.196+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:01:22.199+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T15:01:22.200+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-6] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T15:01:22.216+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T15:01:22.216+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:01:22.218+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T15:01:22.218+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T15:01:22.225+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T15:01:22.226+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T15:01:22.226+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:01:22.229+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T15:01:22.229+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-7] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T15:08:02.189+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T15:08:02.189+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:08:02.192+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T15:08:02.192+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T15:08:02.202+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T15:08:02.202+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T15:08:02.202+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:08:02.206+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T15:08:02.208+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T15:08:02.213+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-1] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T15:08:02.223+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T15:08:02.223+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:08:02.225+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T15:08:02.225+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T15:08:02.231+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T15:08:02.232+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T15:08:02.232+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:08:02.234+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T15:08:02.235+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.service.UserService  : Fetching user with username: manoj
+2026-01-08T15:08:02.242+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-2] c.e.EasyKartBackend.service.CartService  : Fetching cart for user manoj
+2026-01-08T15:08:03.178+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T15:08:03.178+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:08:03.179+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T15:08:03.179+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T15:08:03.184+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T15:08:03.184+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T15:08:03.184+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:08:03.186+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T15:08:03.186+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-3] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T15:08:03.198+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtFilter   : JWT detected in Authorization header
+2026-01-08T15:08:03.198+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:08:03.200+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtFilter   : Authenticating user from JWT: manoj
+2026-01-08T15:08:03.200+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.E.service.CustomUserDetailsService   : Authenticating user: manoj
+2026-01-08T15:08:03.204+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.E.service.CustomUserDetailsService   : User manoj authenticated successfully
+2026-01-08T15:08:03.205+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtUtil     : Validating JWT token
+2026-01-08T15:08:03.205+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtUtil     : Extracting username from JWT
+2026-01-08T15:08:03.207+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.EasyKartBackend.security.JwtFilter   : JWT authentication successful for user: manoj
+2026-01-08T15:08:03.207+05:30  INFO 5612 --- [easykart-service] [http-nio-8081-exec-4] c.e.E.service.ProductService             : Fetching all products
+2026-01-08T15:08:08.615+05:30  WARN 5612 --- [easykart-service] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m10s518ms749µs700ns).
+2026-01-08T15:08:18.927+05:30  INFO 5612 --- [easykart-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-01-08T15:08:26.948+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-HeartbeatExecutor-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/} exception=I/O error on PUT request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE/Vivobook:easykart-service:8081": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on PUT request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE/Vivobook:easykart-service:8081": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.sendHeartBeat(RestTemplateEurekaHttpClient.java:119)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:91)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.DiscoveryClient.renew(DiscoveryClient.java:845)
+	at com.netflix.discovery.DiscoveryClient$HeartbeatThread.run(DiscoveryClient.java:1402)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:639)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:543)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:594)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:659)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 19 more
+
+2026-01-08T15:08:26.948+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/} exception=I/O error on GET request for "http://localhost:8761/eureka/apps/delta": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:8761/eureka/apps/delta": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.getApplicationsInternal(RestTemplateEurekaHttpClient.java:174)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.getDelta(RestTemplateEurekaHttpClient.java:186)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:91)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.DiscoveryClient.getAndUpdateDelta(DiscoveryClient.java:1080)
+	at com.netflix.discovery.DiscoveryClient.fetchRegistry(DiscoveryClient.java:963)
+	at com.netflix.discovery.DiscoveryClient.refreshRegistry(DiscoveryClient.java:1473)
+	at com.netflix.discovery.DiscoveryClient$CacheRefreshThread.run(DiscoveryClient.java:1441)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:639)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:543)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:594)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:659)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 22 more
+
+2026-01-08T15:08:26.948+05:30  WARN 5612 --- [easykart-service] [DiscoveryClient-HeartbeatExecutor-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on PUT request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE/Vivobook:easykart-service:8081": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-01-08T15:08:26.948+05:30  WARN 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on GET request for "http://localhost:8761/eureka/apps/delta": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-01-08T15:08:26.965+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-HeartbeatExecutor-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on PUT request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE/Vivobook:easykart-service:8081": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on PUT request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE/Vivobook:easykart-service:8081": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.sendHeartBeat(RestTemplateEurekaHttpClient.java:119)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89)
+	at com.netflix.discovery.DiscoveryClient.renew(DiscoveryClient.java:845)
+	at com.netflix.discovery.DiscoveryClient$HeartbeatThread.run(DiscoveryClient.java:1402)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:639)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:543)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:594)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:659)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 20 more
+
+2026-01-08T15:08:26.965+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on GET request for "http://localhost:8761/eureka/apps/delta": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:8761/eureka/apps/delta": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.getApplicationsInternal(RestTemplateEurekaHttpClient.java:174)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.getDelta(RestTemplateEurekaHttpClient.java:186)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.DiscoveryClient.getAndUpdateDelta(DiscoveryClient.java:1080)
+	at com.netflix.discovery.DiscoveryClient.fetchRegistry(DiscoveryClient.java:963)
+	at com.netflix.discovery.DiscoveryClient.refreshRegistry(DiscoveryClient.java:1473)
+	at com.netflix.discovery.DiscoveryClient$CacheRefreshThread.run(DiscoveryClient.java:1441)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:639)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:543)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:594)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:659)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 23 more
+
+2026-01-08T15:08:26.966+05:30  WARN 5612 --- [easykart-service] [DiscoveryClient-HeartbeatExecutor-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on PUT request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE/Vivobook:easykart-service:8081": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-01-08T15:08:26.966+05:30  WARN 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on GET request for "http://localhost:8761/eureka/apps/delta": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-01-08T15:08:26.966+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_EASYKART-SERVICE/Vivobook:easykart-service:8081 - was unable to refresh its cache! This periodic background refresh will be retried in 30 seconds. status = Cannot execute request on any known server stacktrace = com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$7.execute(EurekaHttpClientDecorator.java:152)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.getDelta(EurekaHttpClientDecorator.java:149)
+	at com.netflix.discovery.DiscoveryClient.getAndUpdateDelta(DiscoveryClient.java:1080)
+	at com.netflix.discovery.DiscoveryClient.fetchRegistry(DiscoveryClient.java:963)
+	at com.netflix.discovery.DiscoveryClient.refreshRegistry(DiscoveryClient.java:1473)
+	at com.netflix.discovery.DiscoveryClient$CacheRefreshThread.run(DiscoveryClient.java:1441)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+2026-01-08T15:08:26.966+05:30 ERROR 5612 --- [easykart-service] [DiscoveryClient-HeartbeatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_EASYKART-SERVICE/Vivobook:easykart-service:8081 - was unable to send heartbeat!
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient.renew(DiscoveryClient.java:845) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient$HeartbeatThread.run(DiscoveryClient.java:1402) ~[eureka-client-2.0.4.jar:2.0.4]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2026-01-08T15:08:28.220+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application EASYKART-SERVICE with eureka with status DOWN
+2026-01-08T15:08:28.220+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1767865108220, current=DOWN, previous=UP]
+2026-01-08T15:08:28.221+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_EASYKART-SERVICE/Vivobook:easykart-service:8081: registering service...
+2026-01-08T15:08:28.233+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-08T15:08:28.242+05:30  INFO 5612 --- [easykart-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on POST request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:87)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:309)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:639)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:543)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:594)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:659)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 22 more
+
+2026-01-08T15:08:28.243+05:30  WARN 5612 --- [easykart-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-01-08T15:08:28.243+05:30  WARN 5612 --- [easykart-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_EASYKART-SERVICE/Vivobook:easykart-service:8081 - registration failed Cannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.4.jar:2.0.4]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:309) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2026-01-08T15:08:28.245+05:30  WARN 5612 --- [easykart-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.discovery.InstanceInfoReplicator     : There was a problem with the instance info replicator
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.4.jar:2.0.4]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:309) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2026-01-08T15:08:28.247+05:30  INFO 5612 --- [easykart-service] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-01-08T15:08:28.266+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-08T15:08:28.278+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-08T15:08:28.284+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-08T15:08:28.285+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-01-08T15:08:31.287+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-01-08T15:08:31.302+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on DELETE request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE/Vivobook:easykart-service:8081": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on DELETE request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE/Vivobook:easykart-service:8081": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.cancel(RestTemplateEurekaHttpClient.java:100)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:203)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:196)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:387)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:134)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:212)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:798)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:748)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1499)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:707)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1492)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1222)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1183)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:179)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1129)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:639)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:543)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:594)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:659)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 38 more
+
+2026-01-08T15:08:31.302+05:30  WARN 5612 --- [easykart-service] [SpringApplicationShutdownHook] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on DELETE request for "http://localhost:8761/eureka/apps/EASYKART-SERVICE/Vivobook:easykart-service:8081": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-01-08T15:08:31.302+05:30 ERROR 5612 --- [easykart-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_EASYKART-SERVICE/Vivobook:easykart-service:8081 - de-registration failedCannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900) ~[eureka-client-2.0.4.jar:2.0.4]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:203) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:196) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:387) ~[spring-cloud-context-4.3.0.jar:4.3.0]
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:134) ~[spring-cloud-context-4.3.0.jar:4.3.0]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:212) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:798) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:748) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1499) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:707) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1492) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1222) ~[spring-context-6.2.12.jar:6.2.12]
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1183) ~[spring-context-6.2.12.jar:6.2.12]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:179) ~[spring-boot-3.5.7.jar:3.5.7]
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1129) ~[spring-context-6.2.12.jar:6.2.12]
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147) ~[spring-boot-3.5.7.jar:3.5.7]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116) ~[spring-boot-3.5.7.jar:3.5.7]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2026-01-08T15:08:31.307+05:30  INFO 5612 --- [easykart-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient

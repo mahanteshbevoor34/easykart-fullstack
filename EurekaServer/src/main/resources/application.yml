@@ -1,0 +1,22 @@
+server:
+  port: 8761   # Change this per service (8081, 8082, 8083...)
+
+spring:
+  application:
+    name: auth-service
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+  server:
+    enable-self-preservation: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+logging:
+  level:
+    org.springframework: INFO
