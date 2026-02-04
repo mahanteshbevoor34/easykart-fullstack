@@ -13,3 +13,11 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
+
+# Logs
+logs/
+*.log
+*.gz
+
+# Uploads / runtime files
+uploads/
